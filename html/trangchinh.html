@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,9 +11,10 @@
     <style>
     </style>
 </head>
+
 <body>
     <div class="main-wrapper">
-        <!-- Sidebar (cột trái) -->
+        <!-- Sidebar (cột trái) home-->
         <div class="sidebar-wrapper">
             <div class="sidebar-item active">
                 <i class="fas fa-house-user"></i>
@@ -24,7 +26,7 @@
             </div>
             <div class="sidebar-item"><i class="fas fa-search"></i><a href="#">Search</a></div>
             <div class="sidebar-item"><i class="fas fa-bell"></i><a href="#">Notifications</a></div>
-
+            <!-- workspace -->
             <div class="dropdown" id="workspaces-dropdown">
                 <div class="dropdown-label">Workspaces <i class="fas fa-angle-down"></i></div>
                 <div class="dropdown-menu">
@@ -34,32 +36,32 @@
                     <div class="dropdown-item"><i class="fas fa-folder"></i> Others</div>
                 </div>
             </div>
-
+            <!-- categories -->
             <div class="dropdown open" id="categories-dropdown">
-    <div class="dropdown-label">Categories <i class="fas fa-angle-down"></i></div>
-    <div class="dropdown-menu">
-        <a href="Category_document.html" class="dropdown-item">
-            <i class="fas fa-file-lines"></i> Documents
-        </a>
-        <a href="category_photo.html" class="dropdown-item">
-            <i class="fas fa-images"></i> Photos
-        </a>
-        <a href="category_video.html" class="dropdown-item">
-            <i class="fas fa-video"></i> Videos
-        </a>
-        
-        <a href="category_audio.html" class="dropdown-item">
-            <i class="fas fa-music"></i> Audio
-        </a>
-        <a href="share.html" class="dropdown-item">
-            <i class="fas fa-share-from-square"></i> Shared with me
-        </a>
-        <a href="trash.html" class="dropdown-item">
-            <i class="fas fa-trash-can"></i> Trash
-        </a>
-    </div>
-</div>
+                <div class="dropdown-label">Categories <i class="fas fa-angle-down"></i></div>
+                <div class="dropdown-menu">
+                    <a href="Category_document.html" class="dropdown-item">
+                        <i class="fas fa-file-lines"></i> Documents
+                    </a>
+                    <a href="category_photo.html" class="dropdown-item">
+                        <i class="fas fa-images"></i> Photos
+                    </a>
+                    <a href="category_video.html" class="dropdown-item">
+                        <i class="fas fa-video"></i> Videos
+                    </a>
 
+                    <a href="category_audio.html" class="dropdown-item">
+                        <i class="fas fa-music"></i> Audio
+                    </a>
+                    <a href="share.html" class="dropdown-item">
+                        <i class="fas fa-share-from-square"></i> Shared with me
+                    </a>
+                    <a href="trash.html" class="dropdown-item">
+                        <i class="fas fa-trash-can"></i> Trash
+                    </a>
+                </div>
+            </div>
+            <!-- footer -->
             <div class="footer">
                 <div class="sidebar-item"><i class="fas fa-cog"></i> Settings</div>
                 <div class="sidebar-item"><i class="far fa-question-circle"></i> Help & Feedback</div>
@@ -69,15 +71,16 @@
         <!-- Main Content ( cột giữa ) -->
         <div class="Tong">
             <div class="container">
+                <!-- Home -->
                 <div class="Home_Le">
                     <h1><i class="fas fa-house-user"></i> Home</h1>
                 </div>
 
                 <div class="search-bar">
                     <i class="fas fa-search"></i>
-                    <input type="text" placeholder="Search files, folders..." id="mainSearch" />
+                    <input type="text"  id="mainSearch"  placeholder="Search files, folders..."/>
                 </div>
-
+                <!-- Recently -->
                 <div class="section-header">
                     <h2>Recently opened</h2>
                     <a href="#" id="clearRecent">Clear all</a>
@@ -151,7 +154,7 @@
                         </div>
                     </a>
                 </div>
-
+                <!-- All file -->
                 <div class="section-header">
                     <h2>All files</h2>
                     <div class="icon_folder_Home">
@@ -172,17 +175,19 @@
                     <div class="file-item" data-type="folder"><i class="fas fa-folder"></i> haha</div>
                     <div class="file-item" data-type="folder"><i class="fas fa-folder"></i> HoangMyLinh</div>
                     <div class="file-item" data-type="folder"><i class="fas fa-folder"></i> ViThiPhuong</div>
-                    <div class="file-item" data-type="folder"><i class="fas fa-folder"></i> Mon nen tang phat trien web</div>
+                    <div class="file-item" data-type="folder"><i class="fas fa-folder"></i> Mon nen tang phat trien web
+                    </div>
                     <div class="file-item" data-type="email"><i class="far fa-envelope"></i> emailcuatoi</div>
                     <div class="file-item" data-type="code"><i class="fab fa-html5"></i> duanlon.html</div>
                     <div class="file-item" data-type="audio"><i class="fas fa-music"></i> nhactrungthu...</div>
-                    <div class="file-item" data-type="archive"><i class="far fa-file-archive"></i> tonghopcacfileduanlon.zip</div>
+                    <div class="file-item" data-type="archive"><i class="far fa-file-archive"></i>
+                        tonghopcacfileduanlon.zip</div>
                     <div class="file-item" data-type="video"><i class="fas fa-film"></i> nhacdiem10..</div>
                 </div>
             </div>
         </div>
 
-        <!-- Right Panel -->
+        <!-- Right Panel (cột phải) -->
         <div class="right-panel">
             <div class="user-section">
                 <i class="fas fa-circle-user"></i>
@@ -195,7 +200,8 @@
 
             <div class="quick-links">
                 <div class="quick-link"><a href="#"><i class="fas fa-star"></i> Starred</a></div>
-                <div class="quick-link"><a href="share.html"><i class="fas fa-share-from-square"></i> Shared with me</a></div>
+                <div class="quick-link"><a href="share.html"><i class="fas fa-share-from-square"></i> Shared with me</a>
+                </div>
                 <div class="quick-link"><a href="#"><i class="fas fa-clock"></i> Recent</a></div>
                 <div class="quick-link"><a href="trash.html"><i class="fas fa-trash-can"></i> Trash</a></div>
             </div>
@@ -212,7 +218,7 @@
         });
 
         // Tìm kiếm trong All files
-        document.getElementById('mainSearch').addEventListener('input', function(e) {
+        document.getElementById('mainSearch').addEventListener('input', function (e) {
             const query = e.target.value.toLowerCase();
             const files = document.querySelectorAll('#allFiles .file-item');
             files.forEach(file => {
@@ -222,7 +228,7 @@
         });
 
         // Clear recently opened
-        document.getElementById('clearRecent').addEventListener('click', function(e) {
+        document.getElementById('clearRecent').addEventListener('click', function (e) {
             e.preventDefault();
             if (confirm('Clear all recently opened items?')) {
                 document.querySelector('.recently-opened').innerHTML = '<div style="grid-column: 1/-1; text-align: center; color: #9ca3af;">No recent files</div>';
@@ -236,4 +242,5 @@
         });
     </script>
 </body>
+
 </html>
